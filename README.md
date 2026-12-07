@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
-# pd-privacy-odometer
+# Parkinson's Disease Privacy Odometer
 
 A person-held privacy odometer for a Parkinson's digital twin.
 
